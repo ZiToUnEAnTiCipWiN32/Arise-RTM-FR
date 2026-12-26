@@ -1,0 +1,468 @@
+# Export multi-tenues - Arise - RTM
+# Séparateur entre deux tenues : une ligne commençant par ---
+# Les emplacements seront remplis dans l'ordre d'apparition.
+
+name = 1
+top = 118/5
+undershirt = 97/9
+legs = 59/5
+feet = 46/5
+accessories = 125/0
+bags = 56/5
+mask = 0/0
+gloves = 106/5
+decals = 104/0
+armor = 28/8
+hair = -1/0
+hats = 1/0
+glasses = 31/3
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 2
+top = 206/20
+undershirt = 22/0
+legs = 121/0
+feet = 26/5
+accessories = 125/0
+bags = 82/4
+mask = 54/0
+gloves = 110/0
+decals = 11/1
+armor = 21/0
+hair = -1/0
+hats = 59/0
+glasses = 30/4
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 3
+top = 374/17
+undershirt = 122/0
+legs = 59/9
+feet = 55/2
+accessories = 147/0
+bags = 81/16
+mask = 52/2
+gloves = 111/10
+decals = 11/2
+armor = 21/9
+hair = -1/0
+hats = 63/9
+glasses = 30/1
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 4
+top = 83/1
+undershirt = 22/4
+legs = 59/5
+feet = 55/6
+accessories = 125/0
+bags = 81/8
+mask = 118/17
+gloves = 110/4
+decals = 11/2
+armor = 22/5
+hair = -1/0
+hats = 1/0
+glasses = 30/9
+ears = -1/-1
+watches = 40/0
+bracelets = 8/0
+---
+
+name = 5
+top = 374/3
+undershirt = 122/0
+legs = 121/0
+feet = 154/0
+accessories = 125/0
+bags = 85/9
+mask = 54/0
+gloves = 110/3
+decals = 11/0
+armor = 0/0
+hair = -1/0
+hats = 39/0
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = 6/0
+---
+
+name = 6
+top = 487/0
+undershirt = 78/0
+legs = 97/6
+feet = 55/3
+accessories = 147/13
+bags = 56/1
+mask = 166/3
+gloves = 111/12
+decals = 11/4
+armor = 58/0
+hair = -1/0
+hats = 62/1
+glasses = 30/9
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 7
+top = 178/10
+undershirt = 129/0
+legs = 121/0
+feet = 26/2
+accessories = 125/0
+bags = 82/16
+mask = 54/0
+gloves = 110/3
+decals = 96/0
+armor = 21/8
+hair = -1/0
+hats = 59/8
+glasses = 30/0
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 8
+top = 14/1
+undershirt = 151/0
+legs = 77/0
+feet = 64/9
+accessories = 41/0
+bags = 85/22
+mask = 166/1
+gloves = 111/13
+decals = 136/0
+armor = 15/2
+hair = -1/0
+hats = 1/0
+glasses = 30/3
+ears = -1/-1
+watches = 45/0
+bracelets = 10/0
+---
+
+name = 9
+top = 203/8
+undershirt = 153/0
+legs = 59/3
+feet = 48/1
+accessories = 31/0
+bags = 0/0
+mask = 174/18
+gloves = 110/11
+decals = 104/0
+armor = 27/3
+hair = -1/0
+hats = 1/0
+glasses = 30/6
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 10
+top = 274/6
+undershirt = 99/23
+legs = 121/0
+feet = 26/2
+accessories = 125/0
+bags = 85/14
+mask = 134/6
+gloves = 3/0
+decals = 279/0
+armor = 24/8
+hair = -1/0
+hats = 141/0
+glasses = 30/6
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 11
+top = 302/0
+undershirt = 108/1
+legs = 59/3
+feet = 101/5
+accessories = 147/16
+bags = 85/17
+mask = 52/2
+gloves = 78/0
+decals = 116/0
+armor = 20/3
+hair = -1/0
+hats = 1/0
+glasses = 30/0
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 12
+top = 118/8
+undershirt = 193/0
+legs = 77/9
+feet = 64/6
+accessories = 147/16
+bags = 82/16
+mask = 191/2
+gloves = 111/10
+decals = 11/3
+armor = 16/2
+hair = -1/0
+hats = 59/8
+glasses = 27/0
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 13
+top = 374/12
+undershirt = 193/8
+legs = 59/4
+feet = 146/0
+accessories = 147/16
+bags = 41/0
+mask = 241/0
+gloves = 111/3
+decals = 11/1
+armor = 22/4
+hair = -1/0
+hats = 1/0
+glasses = 27/0
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 14
+top = 412/0
+undershirt = 122/0
+legs = 59/8
+feet = 55/0
+accessories = 147/16
+bags = 81/16
+mask = 52/2
+gloves = 110/5
+decals = 11/4
+armor = 28/8
+hair = -1/0
+hats = 59/8
+glasses = 30/3
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 15
+top = 373/18
+undershirt = 122/0
+legs = 97/23
+feet = 26/3
+accessories = 114/0
+bags = 85/12
+mask = 52/0
+gloves = 111/10
+decals = 11/2
+armor = 16/2
+hair = -1/0
+hats = 63/9
+glasses = 30/1
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 16
+top = 278/5
+undershirt = 122/0
+legs = 59/5
+feet = 55/6
+accessories = 125/0
+bags = 0/0
+mask = 245/2
+gloves = 111/5
+decals = 11/0
+armor = 17/2
+hair = -1/0
+hats = 59/5
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 17
+top = 464/2
+undershirt = 122/0
+legs = 97/1
+feet = 101/6
+accessories = 153/0
+bags = 85/9
+mask = 238/0
+gloves = 166/2
+decals = 11/3
+armor = 60/0
+hair = -1/0
+hats = 141/0
+glasses = 55/0
+ears = -1/-1
+watches = 28/0
+bracelets = 6/0
+---
+
+name = 18
+top = 371/2
+undershirt = 212/2
+legs = 178/0
+feet = 140/25
+accessories = 112/2
+bags = 85/17
+mask = 178/18
+gloves = 47/0
+decals = 279/0
+armor = 56/2
+hair = -1/0
+hats = 190/0
+glasses = 26/4
+ears = -1/-1
+watches = 40/5
+bracelets = 8/5
+---
+
+name = 19
+top = 77/0
+undershirt = 23/0
+legs = 59/8
+feet = 7/0
+accessories = 31/0
+bags = 0/0
+mask = 52/2
+gloves = 75/0
+decals = 8/3
+armor = 28/8
+hair = -1/0
+hats = 1/0
+glasses = 16/5
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 20
+top = 202/3
+undershirt = 0/0
+legs = 59/8
+feet = 26/2
+accessories = 41/0
+bags = 44/0
+mask = 95/5
+gloves = 110/3
+decals = 11/1
+armor = 28/8
+hair = -1/0
+hats = 1/0
+glasses = 25/4
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 21
+top = 306/9
+undershirt = 137/1
+legs = 59/2
+feet = 64/9
+accessories = 125/0
+bags = 82/2
+mask = 166/1
+gloves = 111/14
+decals = 94/0
+armor = 22/2
+hats = 1/0
+glasses = 26/24
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+name = 22
+top = 271/14
+undershirt = 22/0
+legs = 59/9
+feet = 7/0
+accessories = 124/1
+bags = 86/9
+mask = 101/9
+gloves = 125/0
+decals = 12/4
+armor = 56/0
+hats = 1/0
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+name = 23
+top = 283/7
+undershirt = 129/0
+legs = 97/3
+feet = 9/1
+accessories = 134/0
+bags = 82/16
+mask = 91/9
+gloves = 110/3
+decals = 11/5
+armor = 22/8
+hats = 1/0
+glasses = 26/1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+name = 24
+top = 207/5
+undershirt = 22/0
+legs = 97/20
+feet = 9/13
+accessories = 147/16
+bags = 82/14
+mask = 110/21
+gloves = 110/3
+decals = 11/1
+armor = 0/0
+hats = 1/0
+glasses = 26/17
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+name = 25
+top = 388/0
+undershirt = 123/4
+legs = 59/9
+feet = 64/1
+accessories = 153/0
+bags = 86/10
+mask = 174/13
+gloves = 110/3
+decals = 11/4
+armor = 16/2
+hats = 1/0
+glasses = 46/3
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1

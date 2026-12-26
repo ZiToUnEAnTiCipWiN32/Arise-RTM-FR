@@ -88,7 +88,7 @@ Va dans **Debug**, puis utilise **« Vérifier une liste (n'écrit rien) »** ou
 
 - **yAmethxst** — outil original Arise - RTM. [X](https://x.com/yAmethxst) · [Discord](https://amethxst.dev/discord)
 - **Zitoune** — fork FR, nouvelles options (niveau, téléports, compétences, export), nettoyage de l'interface, bascule GPL-3.0. [Site](https://zitouneanticip.fr) · [YouTube](https://youtube.com/@Zitoune-anticip-WIN32) · [Twitch](https://twitch.tv/zitouneanticip) · [Discord](https://discord.gg/yBduvdrgHA)
-- **ps4debug-NG** par OpenSourcerer (OSR), maintenu par Pharaoh2k : https://github.com/Pharaoh2k/ps4debug-NG. `ps4debug.bin` est la v1.3.4 de ce payload, sous GPL-3.0. Remerciements : golden, Ctn, SiSTRo, DeathRGH et Pharaoh2k.
+- **ps4debug-NG** par OpenSourcerer (OSR), maintenu par Pharaoh2k : https://github.com/Pharaoh2k/ps4debug-NG. `ps4debug.bin` est la v1.3.5 de ce payload, sous GPL-3.0. Remerciements : golden, Ctn, SiSTRo, DeathRGH et Pharaoh2k.
 - **GoldHEN** par SiSTRo : https://ko-fi.com/sistro/shop
 - **afterglow** par well0nez/m0zz : https://well0nez.github.io/afterglow-web/
 - **libdebug** — bibliothèque cliente C# pour ps4debug, par golden (jogolden) : https://github.com/jogolden/ps4debug. Le dépôt amont ne déclare aucune licence : le code reste la propriété de son auteur. Le fork y a apporté des modifications limitées (UTF-8 des notifications, garde-fous de flux), documentées dans CREDITS.txt.

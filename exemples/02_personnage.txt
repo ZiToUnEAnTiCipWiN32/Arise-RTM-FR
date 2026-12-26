@@ -1,0 +1,32 @@
+# ZitouneMenu -> RTM : Personnage (02_personnage.txt)
+# Genere par tools/gen_rtm_files.js depuis docs/RTM_OPTIONS.md (build L-C91).
+# Ne pas editer a la main : relancer node tools/gen_rtm_files.js.
+# MP_ = personnage selectionne dans RTM : lancer sur Personnage 1, puis sur Personnage 2.
+# Cocher "Enregistrer apres ecriture". Verifier d'abord avec "Verifier une liste".
+# RTM ecrase la valeur ecrite : le menu, lui, ne baisse jamais une stat.
+
+int MP_SCRIPT_INCREASE_STAM 100
+int MP_SCRIPT_INCREASE_STRN 100
+int MP_SCRIPT_INCREASE_LUNG 100
+int MP_SCRIPT_INCREASE_DRIV 100
+int MP_SCRIPT_INCREASE_FLY 100
+int MP_SCRIPT_INCREASE_SHO 100
+int MP_SCRIPT_INCREASE_STL 100
+int MP_SCRIPT_INCREASE_MECH 100
+int MP_STAMINA 100
+int MP_STRENGTH 100
+int MP_LUNG_CAPACITY 100
+int MP_WHEELIE_ABILITY 100
+int MP_FLYING_ABILITY 100
+int MP_SHOOTING_ABILITY 100
+int MP_STEALTH_ABILITY 100
+int MP_CHAR_ABILITY_1_UNLCK -1
+int MP_CHAR_ABILITY_2_UNLCK -1
+int MP_CHAR_ABILITY_3_UNLCK -1
+int MP_CHAR_FM_ABILITY_1_UNLCK -1
+int MP_CHAR_FM_ABILITY_2_UNLCK -1
+int MP_CHAR_FM_ABILITY_3_UNLCK -1
+bool MP_FM_CHANGECHAR_ASKED 0
+int MP_ALLOW_GENDER_CHANGE 1
+int MP_PROSTITUTES_FREQUENTED 1000
+int MP_LAP_DANCED_BOUGHT 25

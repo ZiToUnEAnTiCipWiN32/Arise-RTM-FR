@@ -1,0 +1,681 @@
+# Export multi-tenues - Arise - RTM
+# Séparateur entre deux tenues : une ligne commençant par ---
+# Les emplacements seront remplis dans l'ordre d'apparition.
+
+name = 1
+top = 308/3
+undershirt = 256/0
+legs = 57/3
+feet = 8/0
+accessories = 30/0
+bags = 85/12
+mask = 56/6
+gloves = 128/11
+decals = 113/0
+armor = 27/8
+hair = -1/0
+hats = 1/0
+glasses = 28/19
+ears = -1/-1
+watches = 29/1
+bracelets = 15/1
+---
+
+name = 2
+top = 286/20
+undershirt = 160/0
+legs = 20/1
+feet = 119/12
+accessories = 25/0
+bags = 85/12
+mask = 0/0
+gloves = 57/0
+decals = 10/4
+armor = 29/4
+hair = -1/0
+hats = 1/0
+glasses = 32/1
+ears = -1/-1
+watches = 29/0
+bracelets = 15/1
+---
+
+name = 3
+top = 262/20
+undershirt = 152/0
+legs = 63/6
+feet = 49/0
+accessories = 23/0
+bags = 85/0
+mask = 0/0
+gloves = 0/0
+decals = 104/0
+armor = 29/3
+hair = -1/0
+hats = 59/3
+glasses = 32/6
+ears = -1/-1
+watches = 34/0
+bracelets = 17/0
+---
+
+name = 4
+top = -1/-1
+undershirt = 152/0
+legs = 22/0
+feet = 134/0
+accessories = 95/0
+bags = 0/0
+mask = 11/0
+gloves = 15/0
+decals = 10/5
+armor = 22/8
+hair = -1/0
+hats = 1/0
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 5
+top = 367/3
+undershirt = 152/0
+legs = 43/0
+feet = 49/0
+accessories = 95/0
+bags = 82/16
+mask = 54/0
+gloves = 34/0
+decals = 10/3
+armor = 29/8
+hair = -1/0
+hats = 59/8
+glasses = 24/0
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 6
+top = 211/23
+undershirt = 65/0
+legs = 61/3
+feet = 58/4
+accessories = 95/0
+bags = 53/3
+mask = 101/9
+gloves = 127/11
+decals = 10/2
+armor = 24/3
+hair = -1/0
+hats = 63/3
+glasses = -27/5
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 7
+top = 260/0
+undershirt = 238/3
+legs = 63/5
+feet = 49/1
+accessories = 87/3
+bags = 54/3
+mask = 118/3
+gloves = 126/3
+decals = 104/0
+armor = 23/3
+hair = -1/0
+hats = 1/0
+glasses = 32/6
+ears = -1/-1
+watches = 29/2
+bracelets = 15/2
+---
+
+name = 8
+top = 260/0
+undershirt = 159/0
+legs = 61/5
+feet = 49/0
+accessories = 93/1
+bags = 0/0
+mask = 0/0
+gloves = 32/0
+decals = 0/0
+armor = 0/0
+hair = -1/0
+hats = 59/5
+glasses = 5/0
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 9
+top = 110/7
+undershirt = 238/0
+legs = 61/7
+feet = 49/0
+accessories = 95/0
+bags = 40/0
+mask = 0/0
+gloves = 126/7
+decals = 104/0
+armor = 26/7
+hair = -1/0
+hats = 1/0
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 10
+top = 110/4
+undershirt = 152/0
+legs = 19/2
+feet = 49/0
+accessories = 0/0
+bags = 53/4
+mask = 0/0
+gloves = 60/0
+decals = 10/2
+armor = 25/4
+hair = -1/0
+hats = 59/4
+glasses = 24/0
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 11
+top = 262/19
+undershirt = 152/0
+legs = 102/19
+feet = 72/24
+accessories = 95/0
+bags = 85/2
+mask = 118/2
+gloves = 54/0
+decals = 10/0
+armor = 23/2
+hair = -1/0
+hats = 1/0
+glasses = 32/8
+ears = -1/-1
+watches = 17/0
+bracelets = 13/0
+---
+
+name = 12
+top = 539/12
+undershirt = 238/12
+legs = 61/5
+feet = 49/0
+accessories = 116/16
+bags = 85/8
+mask = 14/15
+gloves = 127/7
+decals = 10/4
+armor = 31/5
+hair = -1/0
+hats = 1/0
+glasses = 28/1
+ears = -1/-1
+watches = 29/0
+bracelets = 15/0
+---
+
+name = 13
+top = 630/0
+undershirt = 238/8
+legs = 125/7
+feet = 67/3
+accessories = 116/0
+bags = 0/0
+mask = 0/0
+gloves = 127/1
+decals = 10/2
+armor = 29/4
+hair = -1/0
+hats = -1/0
+glasses = -1/-1
+ears = -1/-1
+watches = 17/0
+bracelets = 1/0
+---
+
+name = 14
+top = 110/8
+undershirt = 42/0
+legs = 15/0
+feet = 35/0
+accessories = 0/0
+bags = 0/0
+mask = 38/0
+gloves = 115/8
+decals = 10/0
+armor = 25/8
+hair = -1/0
+hats = 59/8
+glasses = 28/1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 15
+top = 111/9
+undershirt = 152/0
+legs = 62/9
+feet = 49/0
+accessories = 95/0
+bags = 40/0
+mask = 0/0
+gloves = 63/0
+decals = 10/1
+armor = 22/7
+hair = -1/0
+hats = 59/7
+glasses = 24/0
+ears = -1/-1
+watches = 17/0
+bracelets = 13/0
+---
+
+name = 16
+top = 287/0
+undershirt = 0/0
+legs = 102/5
+feet = 58/0
+accessories = 95/0
+bags = 82/16
+mask = 0/0
+gloves = 127/5
+decals = 10/1
+armor = 0/0
+hair = -1/0
+hats = 59/8
+glasses = 32/3
+ears = -1/-1
+watches = -1/-1
+bracelets = 17/0
+---
+
+name = 17
+top = 321/2
+undershirt = 238/1
+legs = 100/3
+feet = 50/0
+accessories = 116/16
+bags = 85/22
+mask = 239/0
+gloves = 128/13
+decals = 10/2
+armor = 28/6
+hair = -1/0
+hats = 1/0
+glasses = 32/3
+ears = -1/-1
+watches = 29/3
+bracelets = -1/-1
+---
+
+name = 18
+top = 262/0
+undershirt = 152/0
+legs = 8/0
+feet = 49/0
+accessories = 95/0
+bags = 0/0
+mask = 0/0
+gloves = 119/9
+decals = 10/5
+armor = 23/5
+hair = -1/0
+hats = 59/5
+glasses = 24/0
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 19
+top = 266/18
+undershirt = 159/0
+legs = 100/9
+feet = 49/1
+accessories = 115/16
+bags = 81/7
+mask = 113/3
+gloves = 120/3
+decals = 0/0
+armor = 30/3
+hair = -1/0
+hats = 1/0
+glasses = 44/2
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = 20
+top = 287/13
+undershirt = 42/1
+legs = 22/2
+feet = 35/0
+accessories = 0/0
+bags = 0/0
+mask = 38/0
+gloves = 117/3
+decals = 10/0
+armor = 0/0
+hair = -1/0
+hats = 63/3
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = Tenue 21
+# model=2627665880
+top = 255/0
+undershirt = 238/3
+legs = 63/5
+feet = 49/1
+accessories = 87/3
+bags = 54/3
+mask = 118/3
+gloves = 14/0
+decals = 104/0
+armor = 23/3
+hair = 49/0
+hats = 1/0
+glasses = 32/6
+ears = -1/-1
+watches = 29/2
+bracelets = 15/2
+---
+
+name = Tenue 22
+# model=2627665880
+top = 255/20
+undershirt = 152/0
+legs = 63/6
+feet = 49/0
+accessories = 23/0
+bags = 0/0
+mask = 0/0
+gloves = 14/0
+decals = 104/0
+armor = 29/3
+hair = 49/0
+hats = 59/3
+glasses = 32/6
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = Tenue 23
+# model=2627665880
+top = 103/3
+undershirt = 152/0
+legs = 27/5
+feet = 58/7
+accessories = 116/16
+bags = 48/0
+mask = 0/0
+gloves = 62/0
+decals = 104/0
+armor = 25/8
+hair = 48/0
+hats = 1/0
+glasses = 26/2
+ears = -1/-1
+watches = 17/0
+bracelets = 13/0
+---
+
+name = Tenue 24
+# model=2627665880
+top = 180/4
+undershirt = 152/0
+legs = 102/20
+feet = 49/1
+accessories = 95/0
+bags = 0/0
+mask = 0/0
+gloves = 62/0
+decals = 38/0
+armor = 29/3
+hair = 86/0
+hats = 1/0
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = 0/0
+---
+
+name = Tenue 25
+# model=2627665880
+top = 18/9
+undershirt = 77/0
+legs = 63/6
+feet = 0/0
+accessories = 9/0
+bags = 0/0
+mask = 0/0
+gloves = 18/0
+decals = 157/0
+armor = 0/0
+hair = 58/0
+hats = -1/-1
+glasses = -1/-1
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = Tenue 26
+# model=2627665880
+top = 255/12
+undershirt = 178/1
+legs = 20/2
+feet = 49/0
+accessories = 95/0
+bags = 0/0
+mask = 36/0
+gloves = 14/0
+decals = 124/0
+armor = 29/9
+hair = 81/0
+hats = 59/9
+glasses = -1/-1
+ears = -1/-1
+watches = 29/6
+bracelets = 15/6
+---
+
+name = Tenue 27
+# model=2627665880
+top = 74/1
+undershirt = 152/0
+legs = 102/0
+feet = 49/0
+accessories = 88/1
+bags = 0/0
+mask = 0/0
+gloves = 71/0
+decals = 105/0
+armor = 0/0
+hair = 58/0
+hats = 59/8
+glasses = 24/9
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = Tenue 28
+# model=2627665880
+top = 30/1
+undershirt = 152/0
+legs = 61/5
+feet = 49/0
+accessories = 0/0
+bags = 0/0
+mask = 0/0
+gloves = 61/0
+decals = 10/1
+armor = 19/5
+hair = 58/0
+hats = 59/5
+glasses = -1/-1
+ears = -1/-1
+watches = 17/0
+bracelets = 13/0
+---
+
+name = Tenue 29
+# model=2627665880
+top = 211/23
+undershirt = 194/0
+legs = 90/23
+feet = 121/1
+accessories = 116/16
+bags = 0/0
+mask = 118/3
+gloves = 128/0
+decals = 124/0
+armor = 30/8
+hair = 48/0
+hats = -1/-1
+glasses = -1/-1
+ears = -1/-1
+watches = 29/0
+bracelets = 15/0
+---
+
+name = Tenue 30
+# model=2627665880
+top = 22/0
+undershirt = 160/0
+legs = 17/0
+feet = 35/0
+accessories = 96/0
+bags = 40/0
+mask = 54/0
+gloves = 4/0
+decals = 10/4
+armor = 23/5
+hair = 55/0
+hats = 59/5
+glasses = 32/5
+ears = -1/-1
+watches = 29/0
+bracelets = 15/0
+---
+
+name = Tenue 31
+# model=2627665880
+top = 287/9
+undershirt = -1/-1
+legs = 127/0
+feet = 49/1
+accessories = 95/0
+bags = 85/2
+mask = -1/-1
+gloves = -1/-1
+decals = 10/1
+armor = 29/3
+hats = 59/3
+glasses = 32/0
+ears = -1/-1
+watches = 29/2
+bracelets = 15/2
+---
+
+name = Tenue 32
+# model=2627665880
+top = 136/3
+undershirt = 152/0
+legs = 102/0
+feet = 49/0
+accessories = 98/0
+bags = 0/0
+mask = 54/0
+gloves = 62/0
+decals = 114/0
+armor = 29/9
+hair = 41/0
+hats = 59/8
+glasses = 24/0
+ears = -1/-1
+watches = -1/-1
+bracelets = -1/-1
+---
+
+name = Tenue 33
+# model=2627665880
+top = 18/0
+undershirt = 152/0
+legs = 102/0
+feet = 49/0
+accessories = 0/0
+bags = 0/0
+mask = 0/0
+gloves = 71/0
+decals = 10/1
+armor = 29/8
+hair = 48/0
+hats = 59/8
+glasses = 24/0
+ears = -1/-1
+watches = -1/-1
+bracelets = 9/0
+---
+
+name = Tenue 34
+# model=2627665880
+top = 391/0
+undershirt = 238/3
+legs = 20/1
+feet = 47/2
+accessories = 23/1
+bags = 85/12
+mask = 54/1
+gloves = 128/10
+decals = 10/2
+armor = 22/8
+hair = 53/0
+hats = 1/0
+glasses = -1/-1
+ears = -1/-1
+watches = 17/0
+bracelets = 13/0
+---
+
+name = Tenue 35
+# model=2627665880
+top = 255/0
+undershirt = 239/6
+legs = 63/7
+feet = 54/1
+accessories = 95/0
+bags = 0/0
+mask = 185/4
+gloves = 14/0
+decals = 9/0
+armor = 29/4
+hair = 52/0
+hats = 145/6
+glasses = 32/1
+ears = 6/2
+watches = 29/1
+bracelets = 15/1

@@ -24,7 +24,7 @@ namespace Arise_RTM
         private const int MaxOutfitNameBytes = 31;
         private const int OutfitSlotCount = 20;
         private const int Pad = 8;
-        private const int TeleportHeight = 108;
+        private const int TeleportHeight = 140;
         private const int RightColumnX = 706;
         private const int RightColumnWidth = 274;
 
@@ -86,7 +86,7 @@ namespace Arise_RTM
         private Section slotGroup, formatSection;
         private Section componentsSection, importSection, actionsSection;
         private Label importHintLabel, actionsHintLabel;
-        private TileButton teleportBtn, exportClipboardBtn, exportFileBtn, exportManyBtn;
+        private TileButton teleportBtn, exportClipboardBtn, exportFileBtn, exportManyBtn, exportSeparateBtn;
         private bool formattingImport;
         private bool attached;
 
@@ -152,14 +152,21 @@ namespace Arise_RTM
             importHintLabel.Width = innerW;
 
             // Import : 3 boutons étalés en largeur égale (gap = 10)
-            LayoutThreeButtons(innerW, 10, 178, 26,
+            LayoutThreeButtons(innerW, 10, 146, 26,
                 applyImportButton, importFileButton, importManyButton);
 
-            // Téléport et export : bouton téléport pleine largeur, puis 3 boutons égaux
+            // Téléport et export : bouton téléport pleine largeur, 3 boutons égaux,
+            // puis bouton « fichiers séparés » pleine largeur sur une seconde ligne.
             teleportBtn.SetBounds(10, 28, innerW, 24);
-            actionsHintLabel.Width = innerW;
             LayoutThreeButtons(innerW, 10, 56, 22,
                 exportClipboardBtn, exportFileBtn, exportManyBtn);
+            exportSeparateBtn.SetBounds(10, 82, innerW, 22);
+
+            // Le hint peut wrap sur plusieurs lignes quand la largeur se réduit : on
+            // contraint la largeur max et on agrandit la section pour que tout tienne.
+            actionsHintLabel.MaximumSize = new Size(innerW, 0);
+            int hintBottom = actionsHintLabel.Top + actionsHintLabel.PreferredSize.Height;
+            actionsSection.Height = Math.Max(TeleportHeight, hintBottom + 10);
 
             // ---- Colonne gauche : les 20 slots doivent rester entièrement visibles
             int slotsY = slotGroup.Top;
@@ -276,22 +283,22 @@ namespace Arise_RTM
 
             int importHeight = DesiredHeight - 314 - Pad - TeleportHeight - Pad;
             importSection = new Section { Text = "Import", Location = new Point(358, 314), Size = new Size(340, importHeight) };
-            importBox = new PasteTextBox { Location = new Point(10, 22), Size = new Size(320, 148), Multiline = true, ScrollBars = ScrollBars.Vertical, AcceptsReturn = true };
+            importBox = new PasteTextBox { Location = new Point(10, 22), Size = new Size(320, 116), Multiline = true, ScrollBars = ScrollBars.Vertical, AcceptsReturn = true };
             importBox.TextChanged += (s, e) => ReformatImportText();
             importSection.Controls.Add(importBox);
 
             // 3 boutons sur 1 ligne, repositionnés en largeur par LayoutAdaptive().
-            applyImportButton = new Button { Text = "Appliquer", Location = new Point(10, 178), Size = new Size(100, 26) };
+            applyImportButton = new Button { Text = "Appliquer", Location = new Point(10, 146), Size = new Size(100, 26) };
             applyImportButton.Click += (s, e) => ApplyImportedText(importBox.Text);
-            importFileButton = new Button { Text = "1 tenue", Location = new Point(120, 178), Size = new Size(100, 26) };
+            importFileButton = new Button { Text = "1 tenue", Location = new Point(120, 146), Size = new Size(100, 26) };
             importFileButton.Click += (s, e) => ImportFile();
-            importManyButton = new Button { Text = "20 tenues", Location = new Point(230, 178), Size = new Size(100, 26) };
+            importManyButton = new Button { Text = "20 tenues", Location = new Point(230, 146), Size = new Size(100, 26) };
             importManyButton.Click += (s, e) => ImportBulkFile();
             importSection.Controls.AddRange(new Control[] { applyImportButton, importFileButton, importManyButton });
             importHintLabel = new Label
             {
                 Text = "Appliquer = texte collé ci-dessus · 1 tenue = fichier d'une tenue · 20 tenues = fichier groupé",
-                Location = new Point(10, 208), Size = new Size(320, 16), ForeColor = UiStyle.Muted
+                Location = new Point(10, 176), Size = new Size(320, 16), ForeColor = UiStyle.Muted
             };
             importSection.Controls.Add(importHintLabel);
             Controls.Add(importSection);
@@ -319,10 +326,21 @@ namespace Arise_RTM
             exportManyBtn.Click += (s, e) => ExportBulkFile();
             actionsSection.Controls.Add(exportManyBtn);
 
+            // Export en fichiers séparés : un .txt par tenue dans un dossier choisi.
+            // Compatible 100% avec l'import mono-tenue (FR ou Arise original), pas de séparateur.
+            exportSeparateBtn = new TileButton { Text = "20 tenues → fichiers séparés", Outline = true, Centered = true };
+            exportSeparateBtn.SetBounds(10, 82, 320, 22);
+            exportSeparateBtn.Click += (s, e) => ExportSeparateFiles();
+            actionsSection.Controls.Add(exportSeparateBtn);
+
             actionsHintLabel = new Label
             {
-                Text = "Copier = presse-papier · 1 tenue = fichier d'une tenue · 20 tenues = les 20 tenues",
-                Location = new Point(10, 82), Size = new Size(320, 20), ForeColor = UiStyle.Muted
+                Text = "Copier = presse-papier · 1 tenue = fichier d'une tenue · 20 tenues = fichier groupé" + Environment.NewLine +
+                       "Fichiers séparés = un fichier .txt par tenue dans un dossier (compatible toutes versions)",
+                Location = new Point(10, 110),
+                ForeColor = UiStyle.Muted,
+                AutoSize = true,
+                MaximumSize = new Size(320, 0)
             };
             actionsSection.Controls.Add(actionsHintLabel);
 
@@ -768,6 +786,186 @@ namespace Arise_RTM
                     MessageBox.Show("Erreur d'export : " + ex.Message, "Export groupé", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
             }
+        }
+
+        /// <summary>
+        /// Exporte chaque tenue dans son propre fichier .txt au format mono-tenue standard.
+        /// Les emplacements sans nom sont ignorés. Les noms de fichiers sont nettoyés via
+        /// OutfitExport.SuggestFileName; les doublons de nom sont numérotés -2, -3, etc.
+        /// Le format produit est identique à l'export « 1 tenue » : chaque fichier reste
+        /// réimportable par la version FR et par Arise d'origine (aucun séparateur ajouté).
+        /// </summary>
+        private void ExportSeparateFiles()
+        {
+            if (!attached)
+            {
+                MessageBox.Show("Connectez-vous d'abord au jeu.", "Export en fichiers séparés",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            string picked = FolderPicker.Pick(FindForm(),
+                "Choisir le dossier où écrire les tenues", null);
+            if (string.IsNullOrEmpty(picked))
+                return;
+
+            string outDirFull;
+            try
+            {
+                outDirFull = Path.GetFullPath(picked);
+                Directory.CreateDirectory(outDirFull);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Dossier inaccessible : " + ex.Message,
+                    "Export en fichiers séparés", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            // Stratégie en cas de conflit avec des .txt déjà présents dans le dossier.
+            bool overwrite = false;
+            try
+            {
+                if (Directory.EnumerateFiles(outDirFull, "*.txt").Any())
+                {
+                    DialogResult choice = MessageBox.Show(
+                        "Le dossier contient déjà des fichiers .txt." + Environment.NewLine + Environment.NewLine +
+                        "Oui : écraser les fichiers de même nom." + Environment.NewLine +
+                        "Non : conserver les existants et numéroter les nouveaux (-2, -3...)." + Environment.NewLine +
+                        "Annuler : abandonner.",
+                        "Fichiers existants",
+                        MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+                    if (choice == DialogResult.Cancel) return;
+                    overwrite = choice == DialogResult.Yes;
+                }
+            }
+            catch
+            {
+                // Dossier illisible : on part en Numéroter par sécurité.
+                overwrite = false;
+            }
+
+            int written = 0;
+            int skipped = 0;
+            List<string> warnings = new List<string>();
+            HashSet<string> producedThisRun = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+            for (int slot = 0; slot < OutfitSlotCount; slot++)
+            {
+                string name = slotList.NameOf(slot);
+                if (string.IsNullOrWhiteSpace(name))
+                {
+                    skipped++;
+                    continue;
+                }
+
+                GTAOutfits.OutfitComponents components;
+                try
+                {
+                    components = outfits.ReadComponents(slot);
+                }
+                catch (Exception ex)
+                {
+                    warnings.Add($"Emplacement {slot + 1} : lecture impossible ({ex.Message}).");
+                    continue;
+                }
+
+                string baseFile = OutfitExport.SuggestFileName(name, slot);
+                string targetPath = ResolveTargetPath(outDirFull, baseFile, overwrite, producedThisRun);
+                if (targetPath == null)
+                {
+                    warnings.Add($"Emplacement {slot + 1} : nom de fichier invalide, tenue ignorée.");
+                    continue;
+                }
+
+                try
+                {
+                    OutfitExport.SaveToFile(targetPath, components, name);
+                    producedThisRun.Add(targetPath);
+                    written++;
+                }
+                catch (Exception ex)
+                {
+                    warnings.Add($"Emplacement {slot + 1} : écriture impossible ({ex.Message}).");
+                }
+            }
+
+            host.SetStatus($"{written} tenue(s) exportée(s)", Color.Blue);
+            host.Log($"Export en fichiers séparés : {written} tenue(s) écrite(s) dans {outDirFull} " +
+                     $"({skipped} emplacement(s) vide(s) ignoré(s), {warnings.Count} avertissement(s)).");
+
+            StringBuilder recap = new StringBuilder();
+            recap.AppendLine($"{written} tenue(s) exportée(s) dans :");
+            recap.AppendLine(outDirFull);
+            if (skipped > 0)
+            {
+                recap.AppendLine();
+                recap.AppendLine($"{skipped} emplacement(s) vide(s) ignoré(s).");
+            }
+            if (warnings.Count > 0)
+            {
+                recap.AppendLine();
+                recap.AppendLine("Avertissements :");
+                foreach (string w in warnings) recap.AppendLine(" · " + w);
+            }
+            MessageBox.Show(recap.ToString(), "Export en fichiers séparés",
+                MessageBoxButtons.OK, warnings.Count == 0 ? MessageBoxIcon.Information : MessageBoxIcon.Warning);
+        }
+
+        /// <summary>
+        /// Calcule le chemin de destination d'un fichier dans <paramref name="outDir"/>.
+        /// Rejette (retourne null) tout chemin qui sortirait du dossier cible (sécurité).
+        /// En mode conservation, trouve le premier suffixe -N libre non utilisé ni sur disque
+        /// ni dans la liste des fichiers déjà écrits lors de ce même export.
+        /// </summary>
+        private static string ResolveTargetPath(string outDir, string baseFile,
+            bool overwrite, HashSet<string> producedThisRun)
+        {
+            if (string.IsNullOrWhiteSpace(baseFile))
+                return null;
+
+            string stem = Path.GetFileNameWithoutExtension(baseFile);
+            string ext = Path.GetExtension(baseFile);
+            if (string.IsNullOrEmpty(ext)) ext = ".txt";
+
+            string outDirNormalized = outDir.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar)
+                                            + Path.DirectorySeparatorChar;
+
+            string candidateFull;
+            try
+            {
+                candidateFull = Path.GetFullPath(Path.Combine(outDir, baseFile));
+            }
+            catch
+            {
+                return null;
+            }
+
+            // Anti path-traversal : le chemin résolu doit rester sous outDir.
+            if (!candidateFull.StartsWith(outDirNormalized, StringComparison.OrdinalIgnoreCase))
+                return null;
+
+            // Mode écrasement : on ne vérifie que les collisions intra-run (deux slots au
+            // même nom dans le même export ne doivent pas s'écraser mutuellement).
+            if (overwrite && !producedThisRun.Contains(candidateFull))
+                return candidateFull;
+
+            // Mode numérotation : cherche le premier suffixe libre.
+            for (int n = 1; n <= 999; n++)
+            {
+                string trial = n == 1
+                    ? Path.Combine(outDir, baseFile)
+                    : Path.Combine(outDir, stem + "-" + n + ext);
+                string trialFull;
+                try { trialFull = Path.GetFullPath(trial); }
+                catch { return null; }
+
+                if (!trialFull.StartsWith(outDirNormalized, StringComparison.OrdinalIgnoreCase))
+                    return null;
+                if (!producedThisRun.Contains(trialFull) && !File.Exists(trialFull))
+                    return trialFull;
+            }
+            return null;
         }
 
         private void ApplyImportedText(string text)

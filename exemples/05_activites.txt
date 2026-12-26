@@ -1,0 +1,43 @@
+# ZitouneMenu -> RTM : Activites (05_activites.txt)
+# Genere par tools/gen_rtm_files.js depuis docs/RTM_OPTIONS.md (build L-C91).
+# Ne pas editer a la main : relancer node tools/gen_rtm_files.js.
+# MP_ = personnage selectionne dans RTM : lancer sur Personnage 1, puis sur Personnage 2.
+# Cocher "Enregistrer apres ecriture". Verifier d'abord avec "Verifier une liste".
+# RTM ecrase la valeur ecrite : le menu, lui, ne baisse jamais une stat.
+# pbool/pint : lies au personnage selectionne ; deux passages obligatoires.
+# Types packed releves en DEV (chapeaux) ou fixes par le menu : ne pas changer de famille.
+# RTM ne relit pas les pint : confirmer en jeu (voir README).
+# AWD_* : 1 ligne(s), 1 INT / 0 BOOL (types releves en DEV).
+# Une ligne refusee se reessaie dans l'autre famille (voir README).
+# RTM signale 2 stat(s) de progression (HEIST_*, *_FLOW...) : ecriture voulue, ce sont les deblocages du menu.
+# PARTIEL : voir docs/rtm_files/README.md.
+
+int MP_FM_ACT_PHN -1
+int MP_FM_ACT_PH2 -1
+int MP_FM_ACT_PH3 -1
+int MP_FM_ACT_PH4 -1
+int MP_FM_ACT_PH5 -1
+int MP_FM_ACT_PH6 -1
+int MP_FM_ACT_PH7 -1
+int MP_FM_ACT_PH8 -1
+int MP_FM_ACT_PH9 -1
+int MP_FM_VEH_TX1 -1
+int MP_FM_CUT_DONE -1
+int MP_FM_CUT_DONE_2 -1
+int MP_HOLDUPS_BITSET -1
+int MP_TOTAL_NO_SHOPS_HELD_UP 20
+int MP_WEAPON_PICKUP_BITSET -1
+int MP_WEAPON_PICKUP_BITSET2 -1
+int MP_CR_DIFFERENT_DM 25
+int MP_CR_DIFFERENT_RACES 25
+int MP_SIGNAL_JAMMERS_COLLECTED 50
+int MP_USJS_FOUND 50
+int MP_USJS_COMPLETED 50
+int MP_USJS_TOTAL_COMPLETED 50
+int MP_USJS_FOUND_MASK -1
+int MP_USJS_COMPLETED_MASK -1
+int MP_YACHT_MISSION_PROG 0
+int MP_YACHT_MISSION_FLOW 21845
+int MP_CASINO_DECORATION_GIFT_1 -1
+pbool 12 true        # 0xC
+int MP_AWD_HOLD_UP_SHOPS 20

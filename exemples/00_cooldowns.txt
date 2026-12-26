@@ -1,0 +1,12 @@
+# ZitouneMenu -> RTM : Cooldowns (00_cooldowns.txt)
+# Genere par tools/gen_rtm_files.js depuis docs/RTM_OPTIONS.md (build L-C91).
+# Ne pas editer a la main : relancer node tools/gen_rtm_files.js.
+# MP_ = personnage selectionne dans RTM : lancer sur Personnage 1, puis sur Personnage 2.
+# Cocher "Enregistrer apres ecriture". Verifier d'abord avec "Verifier une liste".
+# RTM ecrase la valeur ecrite : le menu, lui, ne baisse jamais une stat.
+
+int MPPLY_H3_COOLDOWN -1
+int MP_H3_COMPLETEDPOSIX -1
+int MP_ORBITAL_CANNON_COOLDOWN 0
+int MP_XM22JUGGALOWORKCDTIMER 0
+int MP_FIXER_STORY_COOLDOWN -1

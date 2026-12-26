@@ -32,7 +32,7 @@ Matériaux tiers
 ---------------
 
 ps4debug.bin
-  ps4debug-NG v1.3.4 par OpenSourcerer (OSR), le payload envoyé à la console
+  ps4debug-NG v1.3.5 par OpenSourcerer (OSR), le payload envoyé à la console
   pour lire et écrire la mémoire du jeu.
   Dépôt (maintenu par Pharaoh2k) : https://github.com/Pharaoh2k/ps4debug-NG
   Licence GPL-3.0 ; la source et le texte de la licence sont disponibles

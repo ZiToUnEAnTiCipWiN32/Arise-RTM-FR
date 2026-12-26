@@ -1,0 +1,73 @@
+# ZitouneMenu -> RTM : Saisonnier (08_saisonnier.txt)
+# Genere par tools/gen_rtm_files.js depuis docs/RTM_OPTIONS.md (build L-C91).
+# Ne pas editer a la main : relancer node tools/gen_rtm_files.js.
+# MP_ = personnage selectionne dans RTM : lancer sur Personnage 1, puis sur Personnage 2.
+# Cocher "Enregistrer apres ecriture". Verifier d'abord avec "Verifier une liste".
+# RTM ecrase la valeur ecrite : le menu, lui, ne baisse jamais une stat.
+# pbool/pint : lies au personnage selectionne ; deux passages obligatoires.
+# Types packed releves en DEV (chapeaux) ou fixes par le menu : ne pas changer de famille.
+# RTM ne relit pas les pint : confirmer en jeu (voir README).
+# PARTIEL : voir docs/rtm_files/README.md.
+
+pbool 4270 true        # 0x10AE
+pbool 4271 true        # 0x10AF
+pbool 4272 true        # 0x10B0
+pbool 4273 true        # 0x10B1
+pbool 4274 true        # 0x10B2
+pbool 4275 true        # 0x10B3
+pbool 4276 true        # 0x10B4
+pbool 4277 true        # 0x10B5
+pbool 4278 true        # 0x10B6
+pbool 4279 true        # 0x10B7
+pbool 4280 true        # 0x10B8
+pbool 4281 true        # 0x10B9
+pbool 4282 true        # 0x10BA
+pbool 4283 true        # 0x10BB
+pbool 4284 true        # 0x10BC
+pbool 4285 true        # 0x10BD
+pbool 4286 true        # 0x10BE
+pbool 4287 true        # 0x10BF
+pbool 4288 true        # 0x10C0
+pbool 4289 true        # 0x10C1
+pbool 4290 true        # 0x10C2
+pbool 4291 true        # 0x10C3
+pbool 4292 true        # 0x10C4
+pbool 4293 true        # 0x10C5
+pbool 4294 true        # 0x10C6
+pbool 4295 true        # 0x10C7
+pbool 4296 true        # 0x10C8
+pbool 4297 true        # 0x10C9
+pbool 4298 true        # 0x10CA
+pbool 4299 true        # 0x10CB
+pbool 93 true        # 0x5D
+pbool 94 true        # 0x5E
+pbool 95 true        # 0x5F
+pbool 96 true        # 0x60
+pbool 97 true        # 0x61
+pbool 98 true        # 0x62
+pbool 99 true        # 0x63
+pbool 100 true        # 0x64
+pbool 101 true        # 0x65
+pbool 102 true        # 0x66
+pbool 103 true        # 0x67
+pbool 104 true        # 0x68
+pbool 105 true        # 0x69
+pbool 106 true        # 0x6A
+pbool 107 true        # 0x6B
+pbool 108 true        # 0x6C
+pbool 109 true        # 0x6D
+pbool 110 true        # 0x6E
+pbool 111 true        # 0x6F
+pbool 112 true        # 0x70
+pbool 113 true        # 0x71
+pbool 114 true        # 0x72
+pbool 115 true        # 0x73
+pbool 116 true        # 0x74
+pbool 117 true        # 0x75
+pbool 118 true        # 0x76
+pbool 119 true        # 0x77
+pbool 120 true        # 0x78
+pbool 121 true        # 0x79
+pbool 122 true        # 0x7A
+pbool 3607 true        # 0xE17
+pbool 92 true        # 0x5C
